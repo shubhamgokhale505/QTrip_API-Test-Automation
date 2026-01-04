@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="15" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-04T17:11:08 IST" name="Gradle suite" finished-at="2026-01-04T17:13:30 IST" duration-ms="141724">
+    <groups>
+      <group name="API Tests">
+        <method signature="testCase_API_04.testCase_API_04()[pri:0, instance:qtriptest.APITests.testCase_API_04@19e4653c]" name="testCase_API_04" class="qtriptest.APITests.testCase_API_04"/>
+        <method signature="testCase_API_01.testRegisterUser()[pri:1, instance:qtriptest.APITests.testCase_API_01@793f29ff]" name="testRegisterUser" class="qtriptest.APITests.testCase_API_01"/>
+        <method signature="testCase_API_01.testLoginUser()[pri:2, instance:qtriptest.APITests.testCase_API_01@793f29ff]" name="testLoginUser" class="qtriptest.APITests.testCase_API_01"/>
+        <method signature="testCase_API_01.testLoginResponseValidation()[pri:3, instance:qtriptest.APITests.testCase_API_01@793f29ff]" name="testLoginResponseValidation" class="qtriptest.APITests.testCase_API_01"/>
+      </group> <!-- API Tests -->
+      <group name="Login Flow">
+        <method signature="testCase_01.TestCase01(java.lang.String,java.lang.String)[pri:0, instance:qtriptest.tests.testCase_01@4be29ed9]" name="TestCase01" class="qtriptest.tests.testCase_01"/>
+      </group> <!-- Login Flow -->
+    </groups>
+    <test started-at="2026-01-04T17:11:08 IST" name="Gradle test" finished-at="2026-01-04T17:13:30 IST" duration-ms="141724">
+      <class name="qtriptest.APITests.testCase_API_01">
+        <test-method is-config="true" signature="setup()[pri:0, instance:qtriptest.APITests.testCase_API_01@793f29ff]" started-at="2026-01-04T17:13:25 IST" name="setup" finished-at="2026-01-04T17:13:25 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testRegisterUser()[pri:1, instance:qtriptest.APITests.testCase_API_01@793f29ff]" started-at="2026-01-04T17:13:25 IST" name="testRegisterUser" description="Register a new user" finished-at="2026-01-04T17:13:25 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterUser -->
+        <test-method signature="testLoginUser()[pri:2, instance:qtriptest.APITests.testCase_API_01@793f29ff]" started-at="2026-01-04T17:13:26 IST" name="testLoginUser" description="Login with registered user" finished-at="2026-01-04T17:13:27 IST" depends-on-methods="qtriptest.APITests.testCase_API_01.testRegisterUser" duration-ms="1040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginUser -->
+        <test-method signature="testLoginResponseValidation()[pri:3, instance:qtriptest.APITests.testCase_API_01@793f29ff]" started-at="2026-01-04T17:13:28 IST" name="testLoginResponseValidation" description="Validate login response structure" finished-at="2026-01-04T17:13:28 IST" depends-on-methods="qtriptest.APITests.testCase_API_01.testLoginUser" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginResponseValidation -->
+      </class> <!-- qtriptest.APITests.testCase_API_01 -->
+      <class name="qtriptest.APITests.testCase_API_02">
+        <test-method signature="testSearchCity()[pri:1, instance:qtriptest.APITests.testCase_API_02@202b0582]" started-at="2026-01-04T17:13:25 IST" name="testSearchCity" description="Search for city and validate response" finished-at="2026-01-04T17:13:26 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchCity -->
+        <test-method signature="testSearchCityWithJsonPath()[pri:2, instance:qtriptest.APITests.testCase_API_02@202b0582]" started-at="2026-01-04T17:13:27 IST" name="testSearchCityWithJsonPath" description="Validate response using JsonPath and REST Assured matchers" finished-at="2026-01-04T17:13:27 IST" depends-on-methods="qtriptest.APITests.testCase_API_02.testSearchCity" duration-ms="294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchCityWithJsonPath -->
+        <test-method signature="testSearchCitySchemaValidation()[pri:3, instance:qtriptest.APITests.testCase_API_02@202b0582]" started-at="2026-01-04T17:13:28 IST" name="testSearchCitySchemaValidation" description="Validate JSON Schema" finished-at="2026-01-04T17:13:30 IST" depends-on-methods="qtriptest.APITests.testCase_API_02.testSearchCityWithJsonPath" duration-ms="1595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchCitySchemaValidation -->
+      </class> <!-- qtriptest.APITests.testCase_API_02 -->
+      <class name="qtriptest.APITests.testCase_API_03">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:qtriptest.APITests.testCase_API_03@663c9e7a]" started-at="2026-01-04T17:13:25 IST" name="setUp" finished-at="2026-01-04T17:13:25 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRegisterUser()[pri:1, instance:qtriptest.APITests.testCase_API_03@663c9e7a]" started-at="2026-01-04T17:13:25 IST" name="testRegisterUser" finished-at="2026-01-04T17:13:25 IST" duration-ms="75" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterUser -->
+        <test-method signature="testLoginUser()[pri:2, instance:qtriptest.APITests.testCase_API_03@663c9e7a]" started-at="2026-01-04T17:13:27 IST" name="testLoginUser" finished-at="2026-01-04T17:13:27 IST" depends-on-methods="qtriptest.APITests.testCase_API_03.testRegisterUser" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginUser -->
+        <test-method signature="testCreateBooking()[pri:3, instance:qtriptest.APITests.testCase_API_03@663c9e7a]" started-at="2026-01-04T17:13:27 IST" name="testCreateBooking" finished-at="2026-01-04T17:13:28 IST" depends-on-methods="qtriptest.APITests.testCase_API_03.testLoginUser" duration-ms="1155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateBooking -->
+        <test-method signature="testVerifyBookingInReservations()[pri:4, instance:qtriptest.APITests.testCase_API_03@663c9e7a]" started-at="2026-01-04T17:13:30 IST" name="testVerifyBookingInReservations" finished-at="2026-01-04T17:13:30 IST" depends-on-methods="qtriptest.APITests.testCase_API_03.testCreateBooking" duration-ms="90" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVerifyBookingInReservations -->
+      </class> <!-- qtriptest.APITests.testCase_API_03 -->
+      <class name="qtriptest.APITests.testCase_API_04">
+        <test-method signature="testCase_API_04()[pri:0, instance:qtriptest.APITests.testCase_API_04@19e4653c]" started-at="2026-01-04T17:13:22 IST" name="testCase_API_04" finished-at="2026-01-04T17:13:25 IST" duration-ms="3224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCase_API_04 -->
+      </class> <!-- qtriptest.APITests.testCase_API_04 -->
+      <class name="qtriptest.tests.testCase_01">
+        <test-method is-config="true" signature="createDriver()[pri:0, instance:qtriptest.tests.testCase_01@4be29ed9]" started-at="2026-01-04T17:11:08 IST" name="createDriver" finished-at="2026-01-04T17:11:13 IST" duration-ms="4155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDriver -->
+        <test-method signature="TestCase01(java.lang.String,java.lang.String)[pri:0, instance:qtriptest.tests.testCase_01@4be29ed9]" started-at="2026-01-04T17:11:14 IST" name="TestCase01" description="Verify user registration - login - logout" data-provider="data-provider" finished-at="2026-01-04T17:11:57 IST" duration-ms="43086" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[testuser@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[abc@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase01 -->
+        <test-method signature="TestCase01(java.lang.String,java.lang.String)[pri:0, instance:qtriptest.tests.testCase_01@4be29ed9]" started-at="2026-01-04T17:11:57 IST" name="TestCase01" description="Verify user registration - login - logout" data-provider="data-provider" finished-at="2026-01-04T17:12:40 IST" duration-ms="42676" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[TESTUSER@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase01 -->
+        <test-method signature="TestCase01(java.lang.String,java.lang.String)[pri:0, instance:qtriptest.tests.testCase_01@4be29ed9]" started-at="2026-01-04T17:12:40 IST" name="TestCase01" description="Verify user registration - login - logout" data-provider="data-provider" finished-at="2026-01-04T17:13:22 IST" duration-ms="42287" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[123_USER_low@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[QWERTY!!!!]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase01 -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:qtriptest.tests.testCase_01@4be29ed9]" started-at="2026-01-04T17:13:30 IST" name="quitDriver" finished-at="2026-01-04T17:13:30 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- qtriptest.tests.testCase_01 -->
+    </test> <!-- Gradle test -->
+  </suite> <!-- Gradle suite -->
+</testng-results>

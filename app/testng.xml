@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="QTrip API Test Suite" verbose="1">
+    
+    <test name="API Tests">
+        <classes>
+            <class name="qtriptest.apitests.testCase_API_01"/>
+            <class name="qtriptest.apitests.testCase_API_02"/>
+            <class name="qtriptest.apitests.testCase_API_03"/>
+            <class name="qtriptest.apitests.testCase_API_04"/>
+        </classes>
+    </test>
+    
+</suite>

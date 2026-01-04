@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Search City Response Schema",
+  "description": "Schema for validating city search API response",
+  "type": "array",
+  "minItems": 0,
+  "items": {
+    "type": "object",
+    "required": ["id", "city", "description", "image"],
+    "properties": {
+      "id": {
+        "type": "string",
+        "description": "Unique identifier for the city",
+        "pattern": "^[a-z-]+$",
+        "examples": ["bengaluru", "goa", "kolkata"]
+      },
+      "city": {
+        "type": "string",
+        "description": "Display name of the city",
+        "minLength": 1,
+        "examples": ["Bengaluru", "Goa", "Kolkata"]
+      },
+      "description": {
+        "type": "string",
+        "description": "Number of places available",
+        "pattern": "^\\d+\\+ Places$",
+        "examples": ["100+ Places", "250+ Places"]
+      },
+      "image": {
+        "type": "string",
+        "description": "URL of the city image",
+        "format": "uri",
+        "pattern": "^https?://",
+        "examples": ["https://images.pexels.com/photos/..."]
+      }
+    },
+    "additionalProperties": false
+  }
+}
